@@ -67,23 +67,23 @@ Financial-Transaction-Data-Cleaning-SQL/
 
 ## Data Cleaning Workflow
 
--Data Profiling
+- Data Profiling
 
--Missing Value Analysis
+- Missing Value Analysis
 
--Duplicate Detection
+- Duplicate Detection
 
--Text Standardization
+- Text Standardization
 
--Date Cleaning
+- Date Cleaning
 
--Quantity Cleaning
+- Quantity Cleaning
 
--Price Cleaning
+- Price Cleaning
 
--Data Validation
+- Data Validation
 
--Final Clean Table Creation
+- Final Clean Table Creation
 
 ## Skills Demonstrated
 
